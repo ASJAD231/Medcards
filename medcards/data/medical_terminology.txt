@@ -1,0 +1,34 @@
+Prefix|A word part attached to the beginning of a word root that modifies its meaning.||Suffix;Root;Combining vowel|In the word hypotension, hypo- is the prefix meaning below or under.|PREE-fiks
+Suffix|A word part attached to the end of a word root that modifies its meaning, often indicating a condition, procedure or specialty.||Prefix;Root;Combining vowel|In gastritis, the suffix -itis means inflammation.|SUF-iks
+Root|The core part of a medical term that carries its main meaning, usually relating to a body part.|word root|Prefix;Suffix;Combining vowel|In cardiology, cardi is the root meaning heart.
+Combining vowel|A vowel, usually o, that links a root to a suffix or another root to make a term easier to pronounce.|connecting vowel|Root;Suffix;Combining form|The o in gastroenteritis is a combining vowel.
+-itis|A suffix meaning inflammation.|inflammation suffix|Inflammation;Suffix;Gastritis|Appendicitis means inflammation of the appendix.|EYE-tis
+-ectomy|A suffix meaning surgical removal.|excision suffix|Suffix;-otomy;-ostomy|Appendectomy means surgical removal of the appendix.|EK-toh-mee
+-otomy|A suffix meaning cutting into or making an incision.|incision suffix|-ectomy;-ostomy;Suffix|Thoracotomy means making an incision into the chest wall.|OT-oh-mee
+-ostomy|A suffix meaning the creation of a new, artificial opening.|opening suffix|-ectomy;-otomy;Suffix|A colostomy creates an opening from the colon to the body surface.|OS-toh-mee
+-plasty|A suffix meaning surgical repair or reconstruction.|repair suffix|Suffix;-ectomy;-otomy|Rhinoplasty is surgical reshaping of the nose.|PLAS-tee
+-oma|A suffix meaning tumor or mass.|tumor suffix|Neoplasia;Suffix;Carcinoma|Lipoma means a tumor made of fat tissue.|OH-muh
+-emia|A suffix meaning a condition of the blood.|blood condition suffix|Anemia;Suffix;Hematology|Hyperglycemia means high glucose in the blood.|EE-mee-uh
+-pathy|A suffix meaning disease or disorder.|disease suffix|Suffix;Pathology;Neuropathy|Neuropathy means disease of the nerves.|PATH-ee
+-algia|A suffix meaning pain.|pain suffix|Suffix;Analgesic;Nociception|Neuralgia means pain along a nerve.|AL-juh
+-osis|A suffix meaning an abnormal condition or process.|condition suffix|Suffix;Cyanosis;Fibrosis|Cyanosis is a bluish discoloration of the skin.|OH-sis
+hyper-|A prefix meaning above, excessive or increased.|excessive prefix|hypo-;Hypertension;Hyperplasia|Hyperglycemia is abnormally high blood glucose.
+hypo-|A prefix meaning below, under or deficient.|deficient prefix|hyper-;Hypoxia;Hypotension|Hypoglycemia is abnormally low blood glucose.
+tachy-|A prefix meaning fast or rapid.|fast prefix|brady-;Tachycardia;Heart rate|Tachypnea is rapid breathing.|TAK-ee
+brady-|A prefix meaning slow.|slow prefix|tachy-;Bradycardia;Heart rate|Bradypnea is abnormally slow breathing.|BRAD-ee
+dys-|A prefix meaning bad, painful, difficult or abnormal.|difficult prefix|Dysplasia;Dyspnea;Prefix|Dysphagia means difficulty swallowing.
+an-|A prefix meaning without or lacking, written a- before consonants.|a-;without prefix|Anemia;Prefix;Aphasia|Anuria means absence of urine production.
+peri-|A prefix meaning around or surrounding.|around prefix|Pericardium;Peritoneum;Prefix|The pericardium surrounds the heart.|PAIR-ee
+Dyspnea|Difficult or labored breathing, often described as shortness of breath.|shortness of breath|Hypoxia;Tachypnea;Dys-|Dyspnea on exertion may appear during climbing stairs.|DISP-nee-uh
+Tachycardia|A heart rate faster than normal, typically above 100 beats per minute in adults at rest.|fast heart rate|Bradycardia;Cardiac output;tachy-|Fever and anxiety can both cause sinus tachycardia.|tak-ih-KAR-dee-uh
+Bradycardia|A heart rate slower than normal, typically below 60 beats per minute in adults at rest.|slow heart rate|Tachycardia;Cardiac output;brady-|Well-trained athletes may have a resting bradycardia.|brad-ih-KAR-dee-uh
+Hematuria|The presence of blood in the urine.|blood in urine|Kidney;Urinary bladder;-uria|Hematuria can be visible or detected only under a microscope.|hee-muh-TOOR-ee-uh
+Cyanosis|A bluish discoloration of the skin or mucous membranes caused by low oxygen in the blood.||Hypoxia;Hemoglobin;-osis|Cyanosis of the lips can indicate poor oxygenation.|sy-uh-NOH-sis
+Jaundice|A yellow discoloration of the skin and eyes due to excess bilirubin.|icterus|Bilirubin;Liver;Hepatocyte|Newborn jaundice is common in the first week of life.|JAWN-dis
+Auscultation|Listening to sounds inside the body, usually with a stethoscope.||Palpation;Percussion;Physical examination|Auscultation of the lungs can reveal wheezes or crackles.|aws-kul-TAY-shun
+Palpation|Examining the body by feeling with the hands.||Auscultation;Percussion;Physical examination|Palpation of the abdomen helps assess tenderness and organ size.|pal-PAY-shun
+Percussion|Tapping on the body surface to assess the underlying tissues by the sound produced.||Auscultation;Palpation;Physical examination|Percussion over the lung normally produces a resonant sound.|per-KUSH-un
+Etiology|The study of the causes of a disease.|aetiology;cause|Pathology;Diagnosis;Prognosis|The etiology of scurvy is lack of vitamin C.|ee-tee-OL-uh-jee
+Prognosis|The expected course and likely outcome of a disease.||Diagnosis;Etiology;Syndrome|A good prognosis suggests a high likelihood of recovery.|prog-NOH-sis
+Diagnosis|The identification of a disease or condition based on signs, symptoms and tests.|Dx|Prognosis;Etiology;Syndrome|A diagnosis is reached by combining history, examination and investigations.|dy-ag-NOH-sis
+Syndrome|A group of signs and symptoms that occur together and characterize a particular condition.||Diagnosis;Etiology;Prognosis|Down syndrome is associated with an extra copy of chromosome 21.|SIN-drohm

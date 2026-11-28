@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>MedCards – Medical Dictionary &amp; Flashcards</title>
+<meta name="description" content="Search medical terms and learn them with spaced-repetition flashcards, quizzes and progress tracking.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%23dcd3f7'/%3E%3Cpath d='M13 7h6v6h6v6h-6v6h-6v-6H7v-6h6z' fill='%235b4ba8'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+</head>
+<body>
+<a class="skip" href="#app">Skip to content</a>
+<header class="topbar">
+  <a class="brand" href="#/" aria-label="MedCards home"><span class="brand-mark" aria-hidden="true">+</span>MedCards</a>
+  <nav id="nav" aria-label="Main">
+    <a href="#/dictionary" data-nav="dictionary">Dictionary</a>
+    <a href="#/flashcards" data-nav="flashcards">Flashcards</a>
+    <a href="#/quiz" data-nav="quiz">Quiz</a>
+    <a href="#/dashboard" data-nav="dashboard">Dashboard</a>
+    <a href="#/bookmarks" data-nav="bookmarks">Bookmarks</a>
+  </nav>
+  <div id="account" class="account"></div>
+</header>
+<main id="app" tabindex="-1" aria-live="polite"></main>
+<footer class="footer">
+  <p><strong>Educational use only.</strong> MedCards is a study aid, not medical advice. Definitions are written as brief student summaries and have not been clinically reviewed; please check them against your textbooks and lecture notes. The app contains no dosages or treatment recommendations.</p>
+</footer>
+<div id="toast" class="toast" role="status" aria-live="polite"></div>
+<script src="{{ url_for('static', filename='js/core.js') }}"></script>
+<script src="{{ url_for('static', filename='js/dictionary.js') }}"></script>
+<script src="{{ url_for('static', filename='js/study.js') }}"></script>
+<script src="{{ url_for('static', filename='js/account.js') }}"></script>
+<script src="{{ url_for('static', filename='js/main.js') }}"></script>
+</body>
+</html>
